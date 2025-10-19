@@ -1,0 +1,239 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Gửi Em 20/10 💖</title>
+<style>
+  * {margin:0; padding:0; box-sizing:border-box;}
+  body {
+    background: radial-gradient(circle at top, #ffe6f2, #ffb3d9);
+    overflow: hidden;
+    font-family: 'Poppins', sans-serif;
+    text-align: center;
+    color: #ff1a75;
+  }
+
+  /* Màn 1 - Trái tim */
+  #screen1 {
+    position: fixed;
+    top:0; left:0; right:0; bottom:0;
+    display:flex; justify-content:center; align-items:center;
+    background: radial-gradient(circle, #fff0f5, #ffd6eb);
+    transition: opacity 1s ease;
+  }
+  #screen1 img {
+    width:300px; height:300px;
+    cursor:pointer;
+    animation:pulse 2s infinite, glow 3s infinite;
+  }
+  @keyframes pulse {
+    0% {transform:scale(1);}
+    50% {transform:scale(1.15);}
+    100% {transform:scale(1);}
+  }
+  @keyframes glow {
+    0%,100% {filter: drop-shadow(0 0 15px #ff66b3);}
+    50% {filter: drop-shadow(0 0 30px #ff1493);}
+  }
+
+  /* Hoa rơi */
+  .flower {
+    position: fixed;
+    top: -10px;
+    width: 35px;
+    height: 35px;
+    background: url('https://cdn-icons-png.flaticon.com/512/833/833472.png') no-repeat center/contain;
+    animation: fall 10s linear infinite;
+    opacity: 0.9;
+    pointer-events: none;
+  }
+  @keyframes fall {
+    0% {transform: translateY(-10px) rotate(0deg);}
+    100% {transform: translateY(110vh) rotate(360deg);}
+  }
+
+  /* Lấp lánh */
+  .sparkle {
+    position: fixed;
+    width: 3px;
+    height: 3px;
+    background: white;
+    border-radius: 50%;
+    opacity: 0.8;
+    animation: sparkle 2s linear infinite;
+  }
+  @keyframes sparkle {
+    0% {transform: scale(1); opacity:1;}
+    50% {transform: scale(2); opacity:0.3;}
+    100% {transform: scale(1); opacity:1;}
+  }
+
+  /* Màn 2 */
+  #screen2 {display:none; animation:fadeIn 1.5s forwards;}
+  @keyframes fadeIn {from{opacity:0;}to{opacity:1;}}
+  .gallery img {
+    width:260px; height:330px;
+    border-radius:20px;
+    object-fit:cover;
+    box-shadow:0 0 20px rgba(255,0,120,0.4);
+    margin:10px;
+    opacity:0;
+    animation:fadeInImg 2s forwards, rotateImg 10s ease-in-out infinite;
+  }
+  .gallery img:nth-child(1){animation-delay:0.5s;}
+  .gallery img:nth-child(2){animation-delay:1.5s;}
+  @keyframes fadeInImg {to{opacity:1;transform:scale(1.05);}}
+  @keyframes rotateImg {
+    0% {transform: rotate(0deg) scale(1.05);}
+    50% {transform: rotate(5deg) scale(1.05);}
+    100% {transform: rotate(0deg) scale(1.05);}
+  }
+
+  .text {
+    font-size:1.2em;
+    margin:20px;
+    color:#ff007f;
+    line-height:1.7;
+  }
+  .btn {
+    background:#ff4da6;
+    border:none;
+    color:#fff;
+    padding:10px 20px;
+    border-radius:20px;
+    cursor:pointer;
+    font-size:1em;
+    margin-top:20px;
+    box-shadow:0 0 10px #ff66b2;
+  }
+  .btn:hover {background:#ff80bf;}
+
+  /* Màn 3 */
+  #screen3 {
+    display:none;
+    animation:fadeIn 1.5s forwards;
+  }
+  #screen3 img {
+    width:300px; height:auto;
+    margin-top:40px;
+    border-radius:20px;
+    box-shadow:0 0 20px #ff99cc;
+  }
+  #screen3 h2 {
+    color:#ff3399;
+    margin-top:30px;
+    font-size:2em;
+    text-shadow:0 0 20px #fff;
+  }
+
+  /* Chữ bay */
+  .flying-text {
+    position: fixed;
+    font-size: 2em;
+    color: #fff;
+    text-shadow: 0 0 15px #ff66b2;
+    animation: fly 4s linear forwards;
+    pointer-events: none;
+  }
+  @keyframes fly {
+    0% {transform: translateY(0) scale(1); opacity:1;}
+    100% {transform: translateY(-200px) scale(1.5); opacity:0;}
+  }
+</style>
+</head>
+<body>
+
+<!-- Màn 1 -->
+<div id="screen1">
+  <img src="img/traitym.png" alt="Trái tim" id="heart">
+</div>
+
+<!-- Màn 2 -->
+<div id="screen2">
+  <h1 style="margin-top:20px;">💌 Gửi em - cô gái anh thương 💌</h1>
+  <div class="gallery">
+    <img src="img/anh1.jpg" alt="Ảnh 1">
+    <img src="img/a2.jpg" alt="Ảnh 2">
+  </div>
+  <div class="text">
+    Em à 💖<br>
+    Cảm ơn em vì đã đến, để anh biết thế nào là yêu và được yêu 🌸<br>
+    Mỗi nụ cười của em khiến tim anh tan chảy từng chút 💞<br>
+    Dù mai này ra sao, anh vẫn muốn là người nắm tay em đến cuối 💫
+  </div>
+  <button class="btn" id="nextBtn">Bấm tiếp nè.. 💐</button>
+</div>
+
+<!-- Màn 3 -->
+<div id="screen3">
+  <img src="img/hoa.jpg" alt="Hoa">
+  <h2>Chúc em 20/10 thật xinh đẹp và hạnh phúc ❤️<br>Yêu em nhiều lắm!</h2>
+</div>
+
+<!-- Nhạc nền -->
+<video id="music" src="img/video.mp4" loop autoplay muted playsinline style="display:none;"></video>
+
+<script>
+const heart = document.getElementById('heart');
+const screen1 = document.getElementById('screen1');
+const screen2 = document.getElementById('screen2');
+const screen3 = document.getElementById('screen3');
+const nextBtn = document.getElementById('nextBtn');
+const music = document.getElementById('music');
+
+// Khi nhấn trái tim
+heart.addEventListener('click', () => {
+  screen1.style.opacity = 0;
+  setTimeout(() => {
+    screen1.style.display = 'none';
+    screen2.style.display = 'block';
+    music.muted = false;
+    music.play();
+  }, 1000);
+});
+
+// Hoa rơi
+function createFlower() {
+  const flower = document.createElement('div');
+  flower.classList.add('flower');
+  flower.style.left = Math.random() * 100 + 'vw';
+  flower.style.animationDuration = (Math.random() * 5 + 5) + 's';
+  document.body.appendChild(flower);
+  setTimeout(() => flower.remove(), 10000);
+}
+setInterval(createFlower, 600);
+
+// Lấp lánh
+function sparkle() {
+  const sp = document.createElement('div');
+  sp.classList.add('sparkle');
+  sp.style.left = Math.random() * 100 + 'vw';
+  sp.style.top = Math.random() * 100 + 'vh';
+  sp.style.animationDuration = (Math.random() * 2 + 2) + 's';
+  document.body.appendChild(sp);
+  setTimeout(() => sp.remove(), 2000);
+}
+setInterval(sparkle, 150);
+
+// Chữ bay
+function flyingText() {
+  const texts = ['💖 Love U 💖', '🌸 Beautiful 🌸', '💫 Sweet 💫', '❤️ My Girl ❤️'];
+  const text = document.createElement('div');
+  text.classList.add('flying-text');
+  text.innerText = texts[Math.floor(Math.random() * texts.length)];
+  text.style.left = Math.random() * 80 + 'vw';
+  text.style.top = Math.random() * 80 + 'vh';
+  document.body.appendChild(text);
+  setTimeout(() => text.remove(), 4000);
+}
+setInterval(flyingText, 2500);
+
+nextBtn.addEventListener('click', () => {
+  screen2.style.display = 'none';
+  screen3.style.display = 'block';
+});
+</script>
+
+</body>
+</html>
